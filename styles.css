@@ -255,10 +255,7 @@ footer { padding-block: 32px; }
 .menu-grid, .product-grid { grid-template-columns: minmax(0, 1fr); }
 .hero h1 { font-size: 2.5rem; }
 }
-/* =====================================
-   BREWSPACE — PREMIUM MENU POLISH
-   Frontend: Debraj
-   ===================================== */ /* Menu spacing */ .menu-section { padding-top: 76px; padding-bottom: 80px; }
+ /* Menu spacing */ .menu-section { padding-top: 76px; padding-bottom: 80px; }
 .menu-tools { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin: 32px 0 28px; }
 /* Category filter buttons */ .category-tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .category-tabs button { padding: 11px 18px; border: 1px solid #ded2c2; border-radius: 999px; background: transparent; color: #503522; font: inherit; cursor: pointer; transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease, transform 0.25s ease; }
