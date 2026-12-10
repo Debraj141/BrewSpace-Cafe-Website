@@ -1,7 +1,5 @@
 /**
- * ==========================================
  * 1. DATA & STATE (Configuration)
- * ==========================================
  */
 const DEFAULT_PRODUCTS = [
   { id: "p1", name: "Flat White", category: "Hot Coffee", price: 180, description: "Velvety microfoam over a double espresso.", image: "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=80", popular: true },
@@ -24,10 +22,9 @@ let searchTerm = "";
 let toastTimer;
 
 /**
- * ==========================================
+
  * 2. UTILITIES (Helpers)
- * ==========================================
- */
+*/
 // DOM Selectors
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -61,9 +58,9 @@ function showNotification(message) {
 }
 
 /**
- * ==========================================
+
  * 3. MENU COMPONENT (Front Page)
- * ==========================================
+
  */
 function renderCategories() {
   const categories = ["All", "Hot Coffee", "Cold Coffee", "Tea", "Bakes & Bites"];
@@ -114,9 +111,9 @@ function renderMenu() {
 }
 
 /**
- * ==========================================
+
  * 4. BAG / CART COMPONENT
- * ==========================================
+
  */
 function getCartCount() {
   return cart.reduce((total, item) => total + item.qty, 0);
@@ -257,9 +254,9 @@ function populateEditForm(productId) {
 }
 
 /**
- * ==========================================
+
  * 6. UI MODALS & OVERLAYS COMPONENT
- * ==========================================
+
  */
 function openLayer(layerId) {
   closeLayers();
@@ -285,9 +282,9 @@ function generateOrderId() {
 }
 
 /**
- * ==========================================
+
  * 7. EVENT LISTENERS & INITIALIZATION
- * ==========================================
+
  */
 function setupEventListeners() {
   // Navigation & UI Triggers
